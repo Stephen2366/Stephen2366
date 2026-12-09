@@ -1,7 +1,7 @@
-##  **Jilin University** <img src="assets/jlu-mid.svg" height="30" align="middle" /> Bachelor's & Master's
+##  <img src="assets/jlu-mid.svg" height="34" align="middle" /> Jilin University | Bachelor's & Master's
 
-- <img src="assets/Hello-mid3.svg" height="26" align="middle" /> **Hello Inc** - Algorithm Intern   `2026.10 ~ 2027.X`
-- <img src="assets/CIOMP-mid3.svg" height="26" align="middle" /> **CIOMP** - Software Development Intern  ` 2026.3 - 2026.6`
+- <img src="assets/Hello-mid3.svg" height="26" align="middle" /> **Hello Inc** | `Algorithm Intern` | `2026.10 ~ 2027.X`
+- <img src="assets/CIOMP-mid3.svg" height="26" align="middle" /> **CIOMP** | `Software Development Intern` | ` 2026.3 - 2026.6`
 
 <div align="center">
   <img src="https://img.shields.io/badge/Java-FF6A00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/%CF%80-Pi%20Agent-8F8F8F?style=flat-square" alt="Pi Coding Agent" />
