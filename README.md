@@ -3,7 +3,7 @@
 - <img src="assets/Hello-mid3.svg" height="26" align="middle" /> **Hello Inc** : `Algorithm Intern` - `2026.10 ~ 2027.X`
 - <img src="assets/CIOMP-mid3.svg" height="26" align="middle" /> **CIOMP** : `Software Development Intern` - ` 2026.3 ~ 2026.6`
 
-<div>
+<div align="center">
   <img src="https://img.shields.io/badge/Java-FF6A00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/%CF%80-Pi%20Agent-8F8F8F?style=flat-square" alt="Pi Coding Agent" />
  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" /> <img src="https://img.shields.io/badge/RocketMQ-FF6A00?style=flat-square&logo=apacherocketmq&logoColor=white" alt="RocketMQ" />
   <br />
