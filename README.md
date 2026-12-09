@@ -1,4 +1,4 @@
-## <img src="assets/jlu-mid3.svg" height="32" align="middle" />  **Jilin University** | Bachelor's & Master's
+## <img src="assets/jlu-mid4.svg" height="40" align="middle" />  **Jilin University** | Bachelor's & Master's
 
 - <img src="assets/Hello-mid3.svg" height="28" align="middle" /> **Hello Inc** | Algorithm Intern | 2026.10 - 2027.X
 - <img src="assets/CIOMP-mid3.svg" height="28" align="middle" /> **CIOMP** | Software Development Intern | 2026.3 - 2026.6
