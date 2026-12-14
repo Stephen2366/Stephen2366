@@ -1,9 +1,10 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="28px" height="28px"/>
+  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="28px" height="28px" align="middle"/>
   <img src="https://readme-typing-svg.herokuapp.com?font=Cascadia+Code&weight=700&size=17&color=0078D7&center=true&pause=100000&lines=I'm+Stephen,+Agent/Full-Stack+Engineer" alt="Hi"/>
 </div>
 
-##  Jilin University | Bachelor's & Master's
+
+###  Jilin University | Bachelor's & Master's in Software Engineering
 
 - <img src="assets/Hello-mid3.svg" height="26" align="middle" /> **Hello Inc** : `Algorithm Intern` - `2026.10 ~ 2027.X`
 - <img src="assets/CIOMP-mid3.svg" height="26" align="middle" /> **CIOMP** : `Software Development Intern` - ` 2026.3 ~ 2026.6`
